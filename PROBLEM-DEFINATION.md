@@ -7,7 +7,7 @@ _Step 1: Prepare a list of design constrains_
 |2. |Time limit = within 3 months|
 |3. |Battery backup = 3hours|
 
-## PROBLEM DEFINATION VERSION 1.2:-
+## Problem Defination Version 1.2:-
 Design a automatic punching machine for spiral binding having digital display and user friendly within the budget of 4000 and having battery backup 
 of 3 hours. 
 
@@ -23,7 +23,7 @@ _ Step 1. Prepare a list of design functions_
 |2.  |Paper punching indicator |
 |3.  |Buzzer for remaining waste of paper  |
 
-## PROBLEM DEFINATION 1.3:-
+## Problem  Defination Version 1.3:-
 Design a automatic punching machine for spiral binding having digital display and user friendly within the budget of 4000 and having battery backup
 of 3 hours. Machine should include paper punched indicator and buzzer indicator for remainings of punched paper.
 
