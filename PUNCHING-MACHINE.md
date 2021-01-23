@@ -23,7 +23,7 @@ RM bank understands the difficulty of its employees in their various routine act
 
 
 
-## 1.2 Basic Survey and requirements 
+## 1.2 BASIC SURVEY AND REQUIREMENTS 
 
 |SL.NO| Observation from Surveys| Requirements|
 |-----|--------------------------|------------|
@@ -35,7 +35,8 @@ RM bank understands the difficulty of its employees in their various routine act
 
 
 
-## 1.3 Identifying Client's Objectives
+## 1.3 IDENTIFYING CLIENT'S OBJECTIVE
+
 _Step 1: Prepare a list of design objectives_
 |SL.NO| OBJECTIVES|
 |------|---------|
@@ -46,13 +47,18 @@ _Step 1: Prepare a list of design objectives_
 |5.| It must include a buzzer to detect the waste paper generated after punching the paper|
 
 
-## Problem Defination Version 1.1:-
+
+
+
+## Problem Definition Version **1.1** :
 Design automatic punching machine having digital display fully automatic and user friendly.
+___________________________________________________________________________________________________________________________________________________
 
 
 
 
 ## 1.4 IDENTIFY CONSTRAINS
+
 _Step 1: Prepare a list of design constrains_
 
 |SL.NO| OBJECTIVES |
@@ -61,23 +67,31 @@ _Step 1: Prepare a list of design constrains_
 |2. |Time limit = within 3 months|
 |3. |Battery backup = 3hours|
 
-## Problem Defination Version 1.2:-
+
+
+
+## Problem Definition Version **1.2** :
 Design a automatic punching machine for spiral binding having digital display and user friendly within the budget of 4000 and having battery backup 
 of 3 hours. 
-
+__________________________________________________________________________________________________________________________________________________
 
 
 ## 1.5 ESTABLISH FUNCTIONS
-_ Step 1. Prepare a list of design functions_
+
+_Step 1. Prepare a list of design functions_
 
 
 |SL.NO| FUNCTIONS |
 |----| -------------------------|
 |1.  |Spiral binding |
 |2.  |Paper punching indicator |
-|3.  |Buzzer for remaining waste of paper  |
+|3.  |Buzzer for remaining waste of paper|
+____________________________________
 
-## Problem  Defination Version 1.3:-
+
+
+
+## Problem  Definition Version **1.3** :
 Design a automatic punching machine for spiral binding having digital display and user friendly within the budget of 4000 and having battery backup
 of 3 hours. Machine should include paper punched indicator and buzzer indicator for remains of punched paper.
 
