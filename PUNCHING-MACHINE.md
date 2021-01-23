@@ -46,5 +46,8 @@ _Step 1: Prepare a list of design objectives_
 |5.| It must include a buzzer to detect the waste paper generated after punching the paper|
 
 
-## PROBLEM DEFINATION VERSION 1.1:-
+## Problem Defination Version 1.1:-
 Design automatic punching machine having digital display fully automatic and user friendly.
+
+
+
