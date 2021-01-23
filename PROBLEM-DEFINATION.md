@@ -1,5 +1,5 @@
 ## 1.4 IDENTIFY CONSTRAINS
-_Step 1: Prepare a list of design constrains
+_Step 1: Prepare a list of design constrains_
 
 |SL.NO| OBJECTIVES |
 |----|---------------------------|
@@ -14,7 +14,7 @@ of 3 hours.
 
 
 ## 1.5 ESTABLISH FUNCTIONS
-_ Step 1. Prepare a list of design functions
+_ Step 1. Prepare a list of design functions_
 
 
 |SL.NO| FUNCTIONS |
