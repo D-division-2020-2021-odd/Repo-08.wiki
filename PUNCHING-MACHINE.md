@@ -52,7 +52,7 @@ _Step 1: Prepare a list of design objectives_
 
 ## Problem Definition Version **1.1** :
 Design automatic punching machine having digital display fully automatic and user friendly.
-___________________________________________________________________________________________________________________________________________________
+
 
 
 
@@ -73,7 +73,7 @@ _Step 1: Prepare a list of design constrains_
 ## Problem Definition Version **1.2** :
 Design a automatic punching machine for spiral binding having digital display and user friendly within the budget of 4000 and having battery backup 
 of 3 hours. 
-__________________________________________________________________________________________________________________________________________________
+
 
 
 ## 1.5 ESTABLISH FUNCTIONS
@@ -86,7 +86,6 @@ _Step 1. Prepare a list of design functions_
 |1.  |Spiral binding |
 |2.  |Paper punching indicator |
 |3.  |Buzzer for remaining waste of paper|
-____________________________________
 
 
 
