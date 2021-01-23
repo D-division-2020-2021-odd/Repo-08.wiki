@@ -63,9 +63,9 @@ _Step 1: Prepare a list of design constrains_
 
 |SL.NO| OBJECTIVES |
 |----|---------------------------|
-|1. |Budget=less than 4000 |
-|2. |Time limit = within 3 months|
-|3. |Battery backup = 3hours|
+|1. |Budget must be less than 4000 |
+|2. |Time limit  within 3 months|
+|3. |Battery backup must be 3hours|
 
 
 
