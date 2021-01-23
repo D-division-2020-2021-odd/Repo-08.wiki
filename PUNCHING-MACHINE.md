@@ -44,3 +44,7 @@ _Step 1: Prepare a list of design objectives_
 |3.|It must be user friendly|
 |4.|The punching can be used for spiral binding|
 |5.| It must include a buzzer to detect the waste paper generated after punching the paper|
+
+
+## PROBLEM DEFINATION VERSION 1.1:-
+Design automatic punching machine having digital display fully automatic and user friendly.
