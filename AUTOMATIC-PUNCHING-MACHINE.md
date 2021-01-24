@@ -20,8 +20,8 @@ RM bank understands the difficulty of its employees in their various routine act
 |10.|What is the use of punching?| For spiral binding | Objective|
 |11.|What type of indicator it must include to detect the waste paper| Buzzer| Objective|
 |12.|How much machine can cost?| Below 4000| Constraint|
-|13.|Used for spiral binding or file type| Function|
-|14.|Indicator for remains of paper| Function|
+|13.|Used for spiral binding or file type| Spiral| Function|
+|14.|Indicator for remains of paper| Buzzer| Function|
 
 
 
