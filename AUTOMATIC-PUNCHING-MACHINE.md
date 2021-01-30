@@ -20,7 +20,7 @@ RM bank understands the difficulty of its employees in their various routine act
 |10.|What is the use of punching?| For spiral binding | Objective|
 |11.|What type of indicator it must include to detect the waste paper| Buzzer| Objective|
 |12.|How much machine can cost?| Below 4000| Constraint|
-|13.|Used for spiral binding or file type| Spiral| Function|
+|13.|Used for spiral binding or file type| File type| Function|
 |14.|Indicator for remains of paper| Buzzer| Function|
 
 
@@ -94,7 +94,7 @@ _Step 1. Prepare a list of design functions_
 
 
 ## Problem  Definition Version **1.3** :
-Design a automatic punching machine where a client requires punching machine should be automatic and wanting it to be fixed having a budjet of 4000.
+Design a automatic punching machine where a client requires punching machine should be automatic and wanting it to be fixed having a budget of 4000.
 The client wants the machine within 3 months and having a battery backup of 3 months. The client specifies that it should be use A4size papers used for spiral binding. The machine should be user friendly and easy to use. The machine should also indicate the finishing of punched paper and also it should indicate the waste paper tray is full.
 
 
