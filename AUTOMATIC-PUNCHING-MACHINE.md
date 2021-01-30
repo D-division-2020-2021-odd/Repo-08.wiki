@@ -31,7 +31,7 @@ RM bank understands the difficulty of its employees in their various routine act
 |SL.NO| Observation from Surveys| Requirements|
 |-----|--------------------------|------------|
 |1.|Weight of Machine| It is non portable|
-|2.|	Cost| Less than 4000|
+|2.|Cost| Less than 4000|
 |3.|NO. of punches |15 seconds for one paper|
 |4.| Materials to be used | light weight and easily available|
 
@@ -47,7 +47,7 @@ _Step 1: Prepare a list of design objectives_
 |2.|Non portable|
 |3.|It must be user friendly|
 |4.|The punching can be used for file type|
-|5.| It must include a buzzer to detect the waste paper generated after punching the paper|
+|5.|It must include a buzzer to detect the waste paper generated after punching the paper|
 
 
 
