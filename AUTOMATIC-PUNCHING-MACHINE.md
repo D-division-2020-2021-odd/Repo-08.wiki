@@ -46,7 +46,7 @@ _Step 1: Prepare a list of design objectives_
 |1.|Automatic|
 |2.|Non portable|
 |3.|It must be user friendly|
-|4.|The punching can be used for spiral binding|
+|4.|The punching can be used for file type|
 |5.| It must include a buzzer to detect the waste paper generated after punching the paper|
 
 
@@ -95,7 +95,7 @@ _Step 1. Prepare a list of design functions_
 
 ## Problem  Definition Version **1.3** :
 Design a automatic punching machine where a client requires punching machine should be automatic and wanting it to be fixed having a budget of 4000.
-The client wants the machine within 3 months and having a battery backup of 3 months. The client specifies that it should be use A4size papers used for spiral binding. The machine should be user friendly and easy to use. The machine should also indicate the finishing of punched paper and also it should indicate the waste paper tray is full.
+The client wants the machine within 3 months and having a battery backup of 3 months. The client specifies that it should be use A4 size papers used for file type. The machine should be user friendly and easy to use. The machine should also indicate the finishing of punched paper and also it should indicate the waste paper tray is full.
 
 
 
